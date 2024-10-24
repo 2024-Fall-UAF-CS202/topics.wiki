@@ -50,11 +50,35 @@ for (int j=0; j < 3000; j += 1) {
 
 ### `while` loops
 
+Read user input using while loop:
+
 ```c++
 while (cin >> myInputVariable) {
 
 }
 ```
+
+
+A loop that runs forever, unless x = 12
+
+```c++
+while (x != 12) {
+
+}
+```
+
+An infinite loop
+
+```c++
+while (true) {
+
+   if (someCondition) {
+     break; // exits the loop
+   }
+
+}
+```
+
 
 ### `for`-each loops
 
