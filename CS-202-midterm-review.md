@@ -168,3 +168,23 @@ What does printing a value do?
 ```
 
 * Outputs that value to wherever you printed it, presumably the standard output stream of the terminal
+
+Write a function that returns true if a number is greater than 17 and odd, or returns true if the number is 6
+
+```c++
+bool myCoolFunction(int x, std::ostream & out) {
+   if (x > 17 and x % 2 != 0) {
+      return true;
+   } else if (x == 6) {
+      return true;
+   } else {
+      out << "I guess " << x << " isn't the number you were looking for\n";
+      return false;
+   }
+}
+
+void otherFunction() {
+   myCoolFunction(101, std::cout);
+}
+```
+
