@@ -62,12 +62,6 @@ if (x % 2 != 0) {
 }
 ```
 
-Write a function to check if a number is odd
-```c++
-bool isOdd(int x) {
-   return x % 2 != 0;
-}
-```
 
 ## Loops
 
@@ -132,3 +126,26 @@ for (auto entry : myVector) {
 
 }
 ```
+
+## Functions and return
+
+4 parts of every function
+
+1. name
+2. return type
+3. parameter list (may be empty)
+4. body
+
+Write a function to check if a number is odd
+```c++
+bool isOdd(int x) {
+   return x % 2 != 0;
+}
+```
+
+Identify the four parts of the above function
+1. isOdd
+2. bool
+3. (int x)
+4. everything between the curly braces `{ return x % 2 != 0; }`
+
