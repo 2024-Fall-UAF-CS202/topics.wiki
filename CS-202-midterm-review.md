@@ -384,3 +384,22 @@ int main(int argc, char** argv) {
 
 // $ ./myProgram "You are Sooooooo annoying!!!!"
 ```
+
+## Member functions vs other functions
+
+```c++
+void doSomething(std::vector<int> & list) {
+
+}
+
+
+int main() {
+
+ auto numbers = std::vector<int>{1, 2, 3, 10};
+
+ numbers.size(); // size() is a member function
+
+ doSomething(numbers); // not a member function
+
+}
+```
