@@ -48,8 +48,18 @@ for (int j=0; j < 3000; j += 1) {
 }
 ```
 
-
 ### `while` loops
+
+```c++
+while (cin >> myInputVariable) {
+
+}
+```
+
 ### `for`-each loops
 
+```c++
+for (auto entry : myVector) {
 
+}
+```
