@@ -48,7 +48,7 @@ for (int j=0; j < 3000; j += 1) {
 }
 ```
 
-A for loop that iterates from 100 through 1, but skips the body if variable is 17
+Print 100 through 1, but not 17
 
 ```c++
 for (int j{100}; j > 0; j -= 1) {
@@ -58,7 +58,7 @@ for (int j{100}; j > 0; j -= 1) {
    }
 
    // rest of loop body
-
+   cout << j << "\n";
 }
 ```
 
