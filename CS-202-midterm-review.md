@@ -55,6 +55,20 @@ if (x % 2 == 0) {
 }
 ```
 
+Check if number is odd
+```c++
+if (x % 2 != 0) {
+  // number is odd
+}
+```
+
+Write a function to check if a number is odd
+```c++
+bool isOdd(int x) {
+   return x % 2 != 0;
+}
+```
+
 ## Loops
 
 ### `for` loops
