@@ -354,3 +354,33 @@ A variable that is part of a class. Every instance of the class has one
 * What is a member function? 
 
 A function that is defined as part of the class
+
+
+## string concatenation
+
+Make result have 1000 copies of "You are Sooooooo annoying!!!!", separated by newlines, where those were provided as command line arguments.
+
+```c++
+std::string beAnnoying(std::string message, int numCopies)
+{
+  std::string result;
+
+  for (int j{0}; j < numCopies; j += 1) {
+
+     result += message;
+     result += "\n";
+
+  }
+
+  return result;
+}
+
+int main(int argc, char** argv) {
+  
+   auto result = beAnnoying(argv[1], 1000);
+
+   cout << result;
+}
+
+// $ ./myProgram "You are Sooooooo annoying!!!!"
+```
