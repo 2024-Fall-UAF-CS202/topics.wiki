@@ -273,4 +273,11 @@ private:
   int year;
   std::string nickname;
 };
+
+
+int main() {
+   auto me = Person("Lane", 'O', "Schwartz", 1979, "Sugri");
+   
+   cout << me.getNickName() << "\n";
+}
 ```
