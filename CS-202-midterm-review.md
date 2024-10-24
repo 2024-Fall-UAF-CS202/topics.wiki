@@ -256,3 +256,21 @@ Explain why is it important to use #pragma once in headers?
   * Write public getter methods for each variable
   * Write public setter method for nickname
   * Write a friend method so that Person can be printed to cout
+
+```c++
+class Person {
+public:
+  Person(std::string first, char middle, std::string last, int yearOfBirth, std::string nickname);
+
+  std::string getFirst() const;
+
+  void setNickname(std::string newNickname);
+
+private:
+  std::string first_name;
+  char middle_initial;
+  std::string last_name;
+  int year;
+  std::string nickname;
+};
+```
