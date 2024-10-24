@@ -305,7 +305,7 @@ The `Animal` class is an *abstract base class*. It has no constructor, but even 
 class Moose : public Animal {
 
   
-  override int nuLegs() {
+  override int numLegs() {
     return 4;
   }
 
