@@ -127,6 +127,20 @@ for (auto entry : myVector) {
 }
 ```
 
+### Nested loops
+
+```c++
+int x{100};
+
+for (int k{0}; k < 10; k += 2) {
+   for (int j{17}; j > 10; j -= 1) {
+      x += 1;
+   }
+}
+
+cout << x << "\n";
+```
+
 ## Functions and return
 
 4 parts of every function
