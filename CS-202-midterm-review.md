@@ -205,3 +205,30 @@ void otherFunction() {
 }
 ```
 
+## std::vector
+
+Write code that reads integers from the user, stores them in a vector, then prints each item in reverse order
+
+```c++
+auto items = std::vector<int>{};
+int item;
+
+while (cin >> item) {
+   
+  items.push_back(item);
+
+}
+
+// Print in order
+for (auto item : items) {
+   cout << item << "\n";
+}
+
+// Print in normal order using a for loop
+for (int j{0}; j < items.size(); j += 1) {
+   cout << items.at(j) << "\n";
+}
+
+// Print in reverse order
+// Think this through
+```
