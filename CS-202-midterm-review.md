@@ -242,9 +242,17 @@ for (int j{0}; j < items.size(); j += 1) {
 
 ## Headers
 
-Explain why is it important to use #pragma once in heares?
+Explain why is it important to use #pragma once in headers?
 ```c++
 # pragma once
 
 // Some code here
 ```
+
+## Object-oriented programming using C++ classes
+
+* Write a class to represent a Person
+  * Have private member variables representing first name, last name, middle initial, year of birth, and nickname
+  * Write public getter methods for each variable
+  * Write public setter method for nickname
+  * Write a friend method so that Person can be printed to cout
