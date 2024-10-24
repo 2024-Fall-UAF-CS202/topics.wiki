@@ -403,3 +403,27 @@ int main() {
 
 }
 ```
+
+
+## Pass-by-value and pass-by-reference
+
+What is the difference between these two functions
+```c++
+void doSomething(std::vector<int> & list) {
+
+}
+
+void doSomethingElse(std::vector<int> list) {
+
+}
+
+int main() {
+
+  auto myVector = generateSomeTrulyGiganticList();
+
+  doSomething(myVector);     // This uses the existing list
+  
+  doSomethingElse(myVector); // This makes a copy of the large list
+
+}
+```
