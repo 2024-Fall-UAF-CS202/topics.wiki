@@ -237,5 +237,5 @@ for (int j{0}; j < items.size(); j += 1) {
 
 ```c++
 #include <vector>
-#include "foo.h>"
+#include "foo.h"
 ```
