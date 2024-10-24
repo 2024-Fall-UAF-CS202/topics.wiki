@@ -287,7 +287,7 @@ int main() {
 
 ```c++ 
 class Animal {
-  
+  public:
   virtual int numLegs() const = 0;  // What does = 0 mean here?
 };
 
@@ -303,7 +303,7 @@ The `Animal` class is an *abstract base class*. It has no constructor, but even 
 
 ```c++
 class Moose : public Animal {
-
+public:
   
   override int numLegs() const {
     return 4;
@@ -319,3 +319,38 @@ int main() {
 ```
 
 Explain why I'm using the override keyword here.
+
+## Constructors
+
+```c++
+class Moose : public Animal {
+
+public:
+  
+/*
+  Moose(std::string name) {
+     this->name = name;     
+     // Rewrite this to use a better C++ style for constructors
+  }
+*/
+  Moose(std::string name)
+  : name{name}
+  {
+  }
+
+  override int numLegs() const {
+    return 4;
+  }
+
+private:
+  std::string name; // Member variable
+};
+```
+
+* What is a member variable? 
+
+A variable that is part of a class. Every instance of the class has one
+
+* What is a member function? 
+
+A function that is defined as part of the class
