@@ -154,13 +154,17 @@ Identify the four parts of the above function
 
 The `return` keyword means "give this value to whoever called this function"
 
-```
+```c++
 int main() {
   auto result = isOdd(5);  // The value returned by isOdd is given back to main and stored in result 
 }
-
+```
 ### Return vs printing
 
 What does printing a value do?
+
+```c++
+   cout << "Hello world\n"; // sends this string to the standard output stream
+```
 
 * Outputs that value to wherever you printed it, presumably the standard output stream of the terminal
