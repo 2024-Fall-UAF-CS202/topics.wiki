@@ -281,3 +281,16 @@ int main() {
    cout << me.getNickName() << "\n";
 }
 ```
+
+
+## Inheritance
+
+```c++ 
+class Animal {
+  
+  virtual int numLegs() = 0;  // What does = 0 mean here?
+};
+```
+
+* virtual means that a child class *may* implement this function
+* `= 0` means that a child class *must* implement this function
