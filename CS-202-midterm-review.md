@@ -25,3 +25,14 @@ g++ -std=c++17 -c fileB.c++   # Will create fileB.o, the binary representation o
 g++ -std=c++17 -c fileC.c++   # Will create fileC.o, the binary representation of that C++ file
 g++ -o program fileA.o fileB.o fileC.o  # Links the files together along with any needed system object files (for example, the code for <iostream>)
 ```
+
+## Types
+
+* int 1
+* char '1'
+* double 1.0 
+* bool true
+* std::string "1"
+* std::vector
+
+For each of these, you should know what it is and be able to describe it, and identify and provide examples of primitives
