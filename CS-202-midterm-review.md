@@ -288,7 +288,7 @@ int main() {
 ```c++ 
 class Animal {
   
-  virtual int numLegs() = 0;  // What does = 0 mean here?
+  virtual int numLegs() const = 0;  // What does = 0 mean here?
 };
 
 int main() {
@@ -305,7 +305,7 @@ The `Animal` class is an *abstract base class*. It has no constructor, but even 
 class Moose : public Animal {
 
   
-  override int numLegs() {
+  override int numLegs() const {
     return 4;
   }
 
