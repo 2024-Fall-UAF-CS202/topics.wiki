@@ -290,7 +290,31 @@ class Animal {
   
   virtual int numLegs() = 0;  // What does = 0 mean here?
 };
+
+int main() {
+  auto bulwinkle = Animal(); // This will not compile. Why?
+}
 ```
+
+The `Animal` class is an *abstract base class*. It has no constructor, but even if it did, the numLegs function has no body.
 
 * virtual means that a child class *may* implement this function
 * `= 0` means that a child class *must* implement this function
+
+```c++
+class Moose : public Animal {
+
+  
+  override int nuLegs() {
+    return 4;
+  }
+
+};
+
+int main() {
+
+  auto bulwinkle = Moose();
+}
+
+```
+
