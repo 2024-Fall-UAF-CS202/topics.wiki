@@ -149,3 +149,12 @@ Identify the four parts of the above function
 3. (int x)
 4. everything between the curly braces `{ return x % 2 != 0; }`
 
+
+### Return
+
+The `return` keyword means "give this value to whoever called this function"
+
+```
+int main() {
+  auto result = isOdd(5);  // The value returned by isOdd is given back to main and stored in result 
+}
