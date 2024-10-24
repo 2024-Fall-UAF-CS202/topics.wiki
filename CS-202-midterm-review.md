@@ -174,8 +174,10 @@ Write a function that returns true if a number is greater than 17 and odd, or re
 ```c++
 bool myCoolFunction(int x, std::ostream & out) {
    if (x > 17 and x % 2 != 0) {
+      out << "This is the droid you were looking for\n";
       return true;
    } else if (x == 6) {
+      out << "Six is the loveliest number\n";
       return true;
    } else {
       out << "I guess " << x << " isn't the number you were looking for\n";
