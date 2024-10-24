@@ -450,3 +450,15 @@ if (x > 10) {
   // do something else
 }
 ```
+
+## argv and argc
+
+Write a program that prints out all user-provided arguments from argv
+
+```c++
+int main(int argc, char** argv) {
+
+   // you should be able to do this
+
+}
+```
