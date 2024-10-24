@@ -427,3 +427,26 @@ int main() {
 
 }
 ```
+
+
+## if vs else if
+
+```c++
+if (x % 2 == 0) {
+  // do something
+} else if (x > 10) {
+  // do something else
+}
+```
+
+vs
+
+```c++
+if (x % 2 == 0) {
+  // do something
+}
+
+if (x > 10) {
+  // do something else
+}
+```
