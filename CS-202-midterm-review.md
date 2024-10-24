@@ -38,6 +38,23 @@ g++ -o program fileA.o fileB.o fileC.o  # Links the files together along with an
 For each of these, you should know what it is and be able to describe it, and identify and provide examples of primitives
 
 
+## Operations
+
+* `+`
+* `-`
+* `*`
+* `/`
+* `%`  # Remainder after integer division 
+
+Check if a number is even 
+```c++
+if (x % 2 == 0) {
+  // number is even
+} else {
+  // number is odd
+}
+```
+
 ## Loops
 
 ### `for` loops
