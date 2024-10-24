@@ -36,3 +36,20 @@ g++ -o program fileA.o fileB.o fileC.o  # Links the files together along with an
 * std::vector
 
 For each of these, you should know what it is and be able to describe it, and identify and provide examples of primitives
+
+
+## Loops
+
+### `for` loops
+
+```c++
+for (int j=0; j < 3000; j += 1) {
+
+}
+```
+
+
+### `while` loops
+### `for`-each loops
+
+
