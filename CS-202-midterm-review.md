@@ -48,6 +48,20 @@ for (int j=0; j < 3000; j += 1) {
 }
 ```
 
+A for loop that iterates from 100 through 1, but skips the body if variable is 17
+
+```c++
+for (int j{100}; j > 0; j -= 1) {
+
+   if (j == 17) {
+     continue; // skips rest of loop body and restarts at next value
+   }
+
+   // rest of loop body
+
+}
+```
+
 ### `while` loops
 
 Read user input using while loop:
