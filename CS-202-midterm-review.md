@@ -17,4 +17,11 @@ g++ -std=c++17 -o program file.c++
 * -o program sets the name of the output executable being created
 * file.c++ file being compiled
 
+### How to compile a C++ program from the terminal with more than one C++ file
 
+```
+g++ -std=c++17 -c fileA.c++   # Will create fileA.o, the binary representation of that C++ file
+g++ -std=c++17 -c fileB.c++   # Will create fileB.o, the binary representation of that C++ file
+g++ -std=c++17 -c fileC.c++   # Will create fileC.o, the binary representation of that C++ file
+g++ -o program fileA.o fileB.o fileC.o  # Links the files together along with any needed system object files (for example, the code for <iostream>)
+```
