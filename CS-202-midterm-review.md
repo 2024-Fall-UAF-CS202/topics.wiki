@@ -239,3 +239,12 @@ for (int j{0}; j < items.size(); j += 1) {
 #include <vector>
 #include "foo.h"
 ```
+
+## Headers
+
+Explain why is it important to use #pragma once in heares?
+```c++
+# pragma once
+
+// Some code here
+```
