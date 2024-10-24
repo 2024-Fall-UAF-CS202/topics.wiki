@@ -186,7 +186,8 @@ bool myCoolFunction(int x, std::ostream & out) {
 }
 
 void otherFunction() {
-   myCoolFunction(101, std::cout);
+   auto result = myCoolFunction(101, std::cout);
+   // result stores the value returned by myCoolFunction
 }
 ```
 
